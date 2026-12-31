@@ -27,7 +27,7 @@ namespace Core.SQL.SQLServer
         private SQLConfigSingleton(IOptions<ConfigDB> settings)
         {
             Configuration = settings.Value;
-            //ConnectionString = "Data Source=.;Initial Catalog=MS_Order;User ID=sa;Password=sa@@@@@@;MultipleActiveResultSets=True";//Configuration[SQL_CONFIG];
+            //ConnectionString = "Data Source=.;Initial Catalog=MS_Order;User ID=sa;Password=CHANGE_ME;MultipleActiveResultSets=True";//Configuration[SQL_CONFIG];
             ConnectionString = Configuration.ConnectionString;//GetConnectionString(_SQL_CONFIG);
 
             ConnectDbTimeOut = 300;//int.Parse(Configuration[SQL_TIMEOUT]);
